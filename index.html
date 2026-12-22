@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html class="msgapi" lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="css/montserrat_w58j.css" rel="stylesheet">
+<link href="css/geonode_w58j.css" rel="stylesheet">
+<title>KMaP Platform - maintenance</title>
+<!-- automatic redirect  -->
+<meta http-equiv="refresh" content="15; URL=https://www.info-rac.org/currently_offline/">
+
+<style>
+  /* copy this style in the "Custom CSS rules" field of the theme page to apply these new variables */
+  :root {
+    --gn-font-family-sans-serif: 'Titillium Web', sans-serif;
+    --gn-font-family-serif: Georgia, 'Times New Roman', Times, serif;
+    --gn-font-family-monospace: Menlo, Monaco, Consolas, 'Courier New', monospace;
+    --gn-font-family-base: 'Titillium Web', sans-serif;
+    --gn-main-color: #000000;
+    --gn-main-bg: #f9f9f9;
+    --gn-main-border-color: #dddddd;
+    --gn-main-variant-color: #000000;
+    --gn-main-variant-bg: #f2f0f0;
+    --gn-main-hover-color: #000000;
+    --gn-main-hover-bg: #eeeeee;
+    --gn-placeholder-color: #aaaaaa;
+    --gn-placeholder-bg: #dddddd;
+    --gn-disabled-color: #aaaaaa;
+    --gn-disabled-bg: #dddddd;
+    --gn-primary: #000044;
+    --gn-info: #1c66b4;
+    --gn-success: #58cf80;
+    --gn-warning: #ebbc35;
+    --gn-danger: #bb4940;
+    --gn-primary-contrast: #ffffff;
+    --gn-info-contrast: #ffffff;
+    --gn-success-contrast: #ffffff;
+    --gn-warning-contrast: #ffffff;
+    --gn-danger-contrast: #ffffff;
+    --gn-link-color: #397AAB;
+    --gn-link-hover-color: #1b4d74;
+    --gn-image-color: #333333;
+    --gn-image-bg: #f2f2f2;
+    --gn-focus-color: rgba(57, 122, 171, 0.4);
+    --gn-footer-color: #000000;
+    --gn-footer-bg: #ffffff;
+    --gn-footer-link-color: #397AAB;
+    --gn-footer-link-hover-color: #1b4d74;
+    --gn-badge-color: #000000;
+    --gn-badge-bg: #D5D5D5;
+    --gn-loader-color: #000000;
+    --gn-loader-fade-color: rgba(0, 0, 0, 0.2);
+    --gn-loader-primary-contrast-color: #ffffff;
+    --gn-loader-primary-contrast-fade-color: rgba(255, 255, 255, 0.2);
+    --gn-loader-primary-color: #000044;
+    --gn-loader-primary-fade-color: rgba(0, 0, 68, 0.2);
+    --gn-jumbotron-color: #ffffff;
+    --gn-jumbotron-bg: #0c3756;
+    --gn-timeline-selected-bg: rgba(0, 0, 68, 0.05);
+    --gn-timeline-histogram-bg: rgba(0, 0, 68, 0.5);
+    --gn-timeline-histogram-color: #000011;
+    --gn-timeline-range-bg: rgba(0, 0, 0, 0.2);
+    --gn-timeline-playback-range-bg: rgba(128, 218, 158, 0.2);
+    --gn-button-color: #000000;
+    --gn-button-bg: #ffffff;
+    --gn-button-action-border-color: #dddddd;
+    --gn-button-border-color: #ffffff;
+    --gn-button-focus-color: #000000;
+    --gn-button-focus-bg: #e6e6e6;
+    --gn-button-focus-border-color: #e6e6e6;
+    --gn-button-hover-color: #1a1a1a;
+    --gn-button-hover-bg: #e6e6e6;
+    --gn-button-hover-border-color: #e6e6e6;
+    --gn-button-active-color: #1a1a1a;
+    --gn-button-active-bg: #e6e6e6;
+    --gn-button-active-border-color: #e6e6e6;
+    --gn-button-active-hover-color: #1a1a1a;
+    --gn-button-active-hover-bg: #d4d4d4;
+    --gn-button-active-hover-border-color: #d4d4d4;
+    --gn-button-disabled-color: #acacac;
+    --gn-button-disabled-bg: #fcfcfc;
+    --gn-button-disabled-border-color: #fcfcfc;
+    --gn-button-badge-color: #000000;
+    --gn-button-badge-bg: #ffffff;
+    --gn-button-primary-color: #ffffff;
+    --gn-button-primary-bg: #000044;
+    --gn-button-primary-border-color: #000044;
+    --gn-button-primary-focus-color: #ffffff;
+    --gn-button-primary-focus-bg: #000011;
+    --gn-button-primary-focus-border-color: #000000;
+    --gn-button-primary-hover-color: #ffffff;
+    --gn-button-primary-hover-bg: #000011;
+    --gn-button-primary-hover-border-color: #000007;
+    --gn-button-primary-active-color: #ffffff;
+    --gn-button-primary-active-bg: #000011;
+    --gn-button-primary-active-border-color: #000007;
+    --gn-button-primary-active-hover-color: #ffffff;
+    --gn-button-primary-active-hover-bg: #000000;
+    --gn-button-primary-active-hover-border-color: #000000;
+    --gn-button-primary-disabled-color: #ffffff;
+    --gn-button-primary-disabled-bg: #191991;
+    --gn-button-primary-disabled-border-color: #191991;
+    --gn-button-primary-badge-color: #000044;
+    --gn-button-primary-badge-bg: #ffffff;
+    --gn-button-info-color: #ffffff;
+    --gn-button-info-bg: #1c66b4;
+    --gn-button-info-border-color: #1c66b4;
+    --gn-button-info-focus-color: #ffffff;
+    --gn-button-info-focus-bg: #154d88;
+    --gn-button-info-focus-border-color: #0b2746;
+    --gn-button-info-hover-color: #ffffff;
+    --gn-button-info-hover-bg: #154d88;
+    --gn-button-info-hover-border-color: #14487f;
+    --gn-button-info-active-color: #ffffff;
+    --gn-button-info-active-bg: #154d88;
+    --gn-button-info-active-border-color: #14487f;
+    --gn-button-info-active-hover-color: #ffffff;
+    --gn-button-info-active-hover-bg: #103b69;
+    --gn-button-info-active-hover-border-color: #0b2746;
+    --gn-button-info-disabled-color: #ffffff;
+    --gn-button-info-disabled-bg: #709ac6;
+    --gn-button-info-disabled-border-color: #709ac6;
+    --gn-button-info-badge-color: #1c66b4;
+    --gn-button-info-badge-bg: #ffffff;
+    --gn-button-success-color: #ffffff;
+    --gn-button-success-bg: #58cf80;
+    --gn-button-success-border-color: #58cf80;
+    --gn-button-success-focus-color: #ffffff;
+    --gn-button-success-focus-bg: #36be64;
+    --gn-button-success-focus-border-color: #258245;
+    --gn-button-success-hover-color: #ffffff;
+    --gn-button-success-hover-bg: #36be64;
+    --gn-button-success-hover-border-color: #34b660;
+    --gn-button-success-active-color: #ffffff;
+    --gn-button-success-active-bg: #36be64;
+    --gn-button-success-active-border-color: #34b660;
+    --gn-button-success-active-hover-color: #ffffff;
+    --gn-button-success-active-hover-bg: #2fa255;
+    --gn-button-success-active-hover-border-color: #258245;
+    --gn-button-success-disabled-color: #ffffff;
+    --gn-button-success-disabled-bg: #b8d5c2;
+    --gn-button-success-disabled-border-color: #b8d5c2;
+    --gn-button-success-badge-color: #58cf80;
+    --gn-button-success-badge-bg: #ffffff;
+    --gn-button-warning-color: #ffffff;
+    --gn-button-warning-bg: #ebbc35;
+    --gn-button-warning-border-color: #ebbc35;
+    --gn-button-warning-focus-color: #ffffff;
+    --gn-button-warning-focus-bg: #d8a515;
+    --gn-button-warning-focus-border-color: #92700e;
+    --gn-button-warning-hover-color: #ffffff;
+    --gn-button-warning-hover-bg: #d8a515;
+    --gn-button-warning-hover-border-color: #ce9e14;
+    --gn-button-warning-active-color: #ffffff;
+    --gn-button-warning-active-bg: #d8a515;
+    --gn-button-warning-active-border-color: #ce9e14;
+    --gn-button-warning-active-hover-color: #ffffff;
+    --gn-button-warning-active-hover-bg: #b78d12;
+    --gn-button-warning-active-hover-border-color: #92700e;
+    --gn-button-warning-disabled-color: #ffffff;
+    --gn-button-warning-disabled-bg: #e2d2a4;
+    --gn-button-warning-disabled-border-color: #e2d2a4;
+    --gn-button-warning-badge-color: #ebbc35;
+    --gn-button-warning-badge-bg: #ffffff;
+    --gn-button-danger-color: #ffffff;
+    --gn-button-danger-bg: #bb4940;
+    --gn-button-danger-border-color: #bb4940;
+    --gn-button-danger-focus-color: #ffffff;
+    --gn-button-danger-focus-bg: #953a33;
+    --gn-button-danger-focus-border-color: #5c241f;
+    --gn-button-danger-hover-color: #ffffff;
+    --gn-button-danger-hover-bg: #953a33;
+    --gn-button-danger-hover-border-color: #8d3730;
+    --gn-button-danger-active-color: #ffffff;
+    --gn-button-danger-active-bg: #953a33;
+    --gn-button-danger-active-border-color: #8d3730;
+    --gn-button-danger-active-hover-color: #ffffff;
+    --gn-button-danger-active-hover-bg: #7a302a;
+    --gn-button-danger-active-hover-border-color: #5c241f;
+    --gn-button-danger-disabled-color: #ffffff;
+    --gn-button-danger-disabled-bg: #bfa4a2;
+    --gn-button-danger-disabled-border-color: #bfa4a2;
+    --gn-button-danger-badge-color: #bb4940;
+    --gn-button-danger-badge-bg: #ffffff;
+    --gn-button-tray-color: #1a1a1a;
+    --gn-button-tray-bg: #ffffff;
+    --gn-button-tray-border-color: #00004e;
+    --gn-button-tray-focus-color: #1a1a1a;
+    --gn-button-tray-focus-bg: #e6e6e6;
+    --gn-button-tray-focus-border-color: #000000;
+    --gn-button-tray-hover-color: #1a1a1a;
+    --gn-button-tray-hover-bg: #e6e6e6;
+    --gn-button-tray-hover-border-color: #00003a;
+    --gn-button-tray-active-color: #1a1a1a;
+    --gn-button-tray-active-bg: #e6e6e6;
+    --gn-button-tray-active-border-color: #00003a;
+    --gn-button-tray-active-hover-color: #1a1a1a;
+    --gn-button-tray-active-hover-bg: #d4d4d4;
+    --gn-button-tray-active-hover-border-color: #000000;
+    --gn-button-tray-disabled-color: #1a1a1a;
+    --gn-button-tray-disabled-bg: #ffffff;
+    --gn-button-tray-disabled-border-color: #ffffff;
+    --gn-button-tray-badge-color: #ffffff;
+    --gn-button-tray-badge-bg: #1a1a1a;
+    --gn-title-primary: #1B75BB;
+    --gn-tooltip-bg-color: #4b4b4b;
+  }
+
+</style>
+
+	
+        
+    <meta name="title" property="og:title" content="KMaP - UNEP-MAP Knowledge Management Platform">
+    <meta name="description" property="og:description" content="KMAP is conceived as a unique access hub to e UNEP-MAP (Mediterranean Action Plan) knowledge heritage">
+    <meta name="image" property="og:image:secure_url" content="img/kmap.info-rac.org.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:type" content="website">
+    
+    <link href="css/titilliumweb_w58j.css" rel="stylesheet">
+
+	<body class="msgapi ms2" data-ms2-container="ms2">
+        <div class="gn-page-wrapper gn-desktop">
+            <div class="gn-theme gn-homepage">
+
+<header class="gn-main-header" style="background-position-y: 0%;">
+
+<style>
+    header.gn-main-header {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+    header .kmap-background img{
+        width: 100%;
+        object-fit: cover;
+    }
+    header .kmap-background.home img {
+        height: 500px;
+        clip-path: ellipse(95% 100% at 50% -4%);
+    }
+    header .kmap-background.home {
+        filter: drop-shadow(#000 0px 0px 0.75rem);
+    }
+    header .kmap-background.page img {
+        height: 170px;
+    }
+    #gn-brand-navbar {
+        position: absolute;
+        top: 0;
+    }
+    #gn-brand-navbar {
+        background-color: transparent;
+    }
+    #gn-brand-navbar  {
+        min-height: 170px;
+        --gn-button-primary-color: #ffffff;
+        --gn-button-primary-bg: #1c67b6;
+        --gn-button-primary-border-color: #1c67b6;
+        --gn-button-primary-focus-color: #ffffff;
+        --gn-button-primary-focus-bg: #154e8a;
+        --gn-button-primary-focus-border-color: #0b2848;
+        --gn-button-primary-hover-color: #ffffff;
+        --gn-button-primary-hover-bg: #154e8a;
+        --gn-button-primary-hover-border-color: #144981;
+        --gn-button-primary-active-color: #ffffff;
+        --gn-button-primary-active-bg: #154e8a;
+        --gn-button-primary-active-border-color: #144981;
+        --gn-button-primary-active-hover-color: #ffffff;
+        --gn-button-primary-active-hover-bg: #103c6b;
+        --gn-button-primary-active-hover-border-color: #0b2848;
+        --gn-button-primary-disabled-color: #ffffff;
+        --gn-button-primary-disabled-bg: #719bc7;
+        --gn-button-primary-disabled-border-color: #719bc7;
+        --gn-button-primary-badge-color: #1c67b6;
+        --gn-button-primary-badge-bg: #ffffff;
+    }
+    #kmap-logo {
+        text-align: center;
+        padding: 0.25rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        max-width: 400px;
+    }
+    .home #kmap-logo {
+        max-width: 600px;
+    }
+    #kmap-logo .logo-container {
+        display: flex;
+        align-items: center;
+    }
+    #kmap-logo .logo-container .logo-text {
+        max-width: 250px;
+        text-align: left;
+        padding: 0 0 10px 10px;
+        font-size: 1rem;
+        color: white;
+    }
+    .home #kmap-logo .logo-container .logo-text {
+        font-size: 1.5rem;
+    }
+    #kmap-logo img {
+        max-width: 220px;
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+    .home #kmap-logo img {
+        max-width: 320px;
+    }
+    #kmap-logo .sub-text {
+        color: #b0f40b;
+        font-style: italic;
+    }
+    #gn-brand-navbar {
+        font-size: 1.2rem;
+    }
+
+    #gn-brand-navbar.gn-menu .gn-menu-content-left .gn-menu-list img {
+        height: 3.1em;
+    }
+    ul.kmap-menu {
+        display: flex;
+        align-items: center;
+        padding: 0;
+        margin: 0;
+        list-style: none;
+        color: #ffffff;
+        font-size: 1.7em;
+    }
+    .home ul.kmap-menu {
+        font-size: 2.5em;
+    }
+    .kmap-menu-item {
+        --kmap-menu-icon-bg: #b0f40b;
+    }
+    .kmap-menu-label {
+        color: var(--kmap-menu-icon-bg);
+        font-size: 0.35em;
+        text-align: center;
+        text-transform: uppercase;
+        margin-top: -1em;
+    }
+    .home .kmap-menu-label .sub-text {
+        display: block;
+        color: #ffffff;
+        font-size: 0.7em;
+    }
+    .kmap-menu-label .sub-text {
+        display: none;
+    }
+    .kmap-menu-icon {
+        position: relative;
+        border-radius: 50%;
+        width: 2em;
+        height: 2em;
+        color: #000000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 0.4em;
+        border: 0.2em solid var(--kmap-menu-icon-bg);
+        border-bottom-color: transparent;
+        border-left-color: transparent;
+        border-right-color: transparent;
+        padding: 1em;
+        z-index: 1;
+    }
+    .kmap-menu-icon::before {
+        transition: transform .2s;
+        position: absolute;
+        width: 1.4em;
+        height: 1.4em;
+        background-color: var(--kmap-menu-icon-bg);
+        border-radius: 50%;
+        content: '';
+        z-index: -1;
+    }
+    .kmap-menu-icon:hover::before {
+        transform: scale(1.1);
+    }
+    .kmap-menu-icon::after {
+        position: absolute;
+        width: 2em;
+        height: 2em;
+        border: 0.2em solid #ffffff;
+        border-top-color: transparent;
+        border-left-color: transparent;
+        border-right-color: transparent;
+        border-radius: 50%;
+        content: '';
+        z-index: -1;
+        left: calc(100% - 0.4em);
+        top: calc(-100% + 0.75em);
+    }
+    .kmap-menu-icon img {
+        width: 1.4em;
+        height: 1.4em;
+        object-fit: contain;
+    }
+    .kmap-menu-item:last-child .kmap-menu-icon::after {
+        display: none;
+    }
+    .kmap-menu-item.active .kmap-menu-label,
+    .kmap-menu-item:hover .kmap-menu-label {
+        font-weight: bold;
+        color: var(--kmap-menu-icon-bg);
+        text-decoration: underline;
+        text-decoration-color: var(--kmap-menu-icon-bg);
+    }
+    #gn-search-bar-apply,
+    #gn-search-bar-clear,
+    #gn-search-bar,
+    #gn-search-bar-bottom-apply,
+    #gn-search-bar-bottom-clear,
+    #gn-search-bar-bottom {
+        border-radius: 20px;
+    }
+    #gn-brand-navbar-bottom {
+        display: none;
+        margin-bottom: 0;
+    }
+    #sign-in {
+        border-top-left-radius: 1.5rem;
+        border-bottom-left-radius: 1.5rem;
+        position:relative;
+        width: 4rem;
+        right: -1rem;
+        text-align: left;
+    }
+    #sign-in img {
+        width: 1.5rem;
+        height: 1.5rem;
+        object-fit: contain;
+    }
+    #gn-brand-navbar.home .gn-menu-content {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    #gn-brand-navbar .gn-menu-content-left {
+        padding: 20px;
+    }
+    #gn-brand-navbar.home .gn-menu-content-right {
+        align-self: center;
+    }
+    #gn-brand-navbar.home .gn-menu-content-center {
+        margin-top: -3.75rem;
+    }
+    #gn-brand-navbar .gn-menu-content-center {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .msgapi .gn-search-bar {
+        max-width: 600px;
+        margin: 2.5rem;
+    }
+    #gn-brand-navbar.home .kmap-menu-icon img {
+        transition: transform .2s;
+        height: 4rem;
+    }
+    #gn-brand-navbar .kmap-menu-icon img {
+        transition: transform .2s;
+    }
+    #gn-brand-navbar.home .kmap-menu-icon:hover img {
+        transform: scale(1.1);
+    }
+    #gn-brand-navbar .kmap-menu-icon:hover img {
+        transform: scale(1.1);
+    }
+    #gn-brand-navbar.home .gn-menu-content-center .gn-menu-list>li {
+        position: absolute;
+        right: 0;
+    }
+    .home #sign-in {
+        position: absolute;
+        top: 2rem;
+    }
+    .home .gn-user-menu-dropdown{
+        position: absolute;
+        top: 2rem;
+        right: 0;
+    }
+    .gn-menu .dropdown.gn-user-menu-dropdown {
+        padding-right: 20px;
+    }
+    @media screen and (min-width: 768px) {
+        .msgapi .gn-search-bar {
+            min-width: 410px
+        }
+    }
+    @media (max-width: 1200px) {
+        #gn-brand-navbar {
+            font-size: 1rem;
+        }
+        header .kmap-background.home img {
+            height: 420px;
+        }
+        #gn-brand-navbar.home .kmap-menu-icon img {
+            height: 2.5rem;
+        }
+        .msgapi .gn-search-bar {
+            max-width: 500px;
+            margin: 1rem;
+        }
+        #kmap-logo img {
+            max-width: 180px;
+        }
+        #gn-brand-navbar .gn-menu-content-left {
+            padding: 10px;
+        }
+        #gn-brand-navbar.home .gn-menu-content-center {
+            margin-top: 0;
+        }
+        .home #kmap-logo img {
+            max-width: 280px;
+        }
+        .home #kmap-logo .logo-container .logo-text {
+            font-size: 1.3rem;
+        }
+    }
+    @media (max-width: 900px) {
+        #sign-in {
+            position: absolute;
+            top: 50px;
+        }
+        header .kmap-background.page img {
+            height: 250px;
+        }
+        .home #kmap-logo {
+            max-width: 400px;
+        }
+        .home #kmap-logo img {
+            max-width: 220px;
+        }
+        .home #kmap-logo .logo-container .logo-text {
+            font-size: 1rem;
+        }
+        #gn-brand-navbar {
+            font-size: 0.9rem;
+        }
+        #gn-brand-navbar .gn-menu-content {
+            flex-direction: column;
+        }
+        .msgapi #gn-brand-navbar.gn-menu .gn-menu-list>li>* {
+            margin: 0;
+        }
+        #gn-brand-navbar .gn-menu-content-left {
+            padding: 0;
+        }
+        #gn-brand-navbar.home .gn-menu-content-center {
+            margin-top: 0;
+        }
+        .msgapi .gn-search-bar {
+            width: 400px;
+            margin: 1rem;
+        }
+    }
+</style>
+<div class="kmap-background home"><img src="img/SFONDO-MAPPA-HEADER-02_w58j.jpg"></div>
+<nav id="gn-brand-navbar" class="gn-menu gn-menu-symmetric home">
+    <div class="gn-menu-container ">
+        <div class="gn-menu-content">
+            <div class="gn-menu-content-left">
+                <ul class="gn-menu-list">
+                    <li>
+			    <div style="position: relative;">
+                <a href="https://www.youtube.com/watch?v=VMhEfTr30gE" target="_blank" style="height: 100%;left: 0;width: 75%;display: block;	position: absolute;" title="Go to UNEP-MAP youtube video"></a>
+				<a title="Go to INFO/RAC homepage" href="http://www.info-rac.org/" target="_blank" style="position: absolute;top: 0;right: 0;width: 24%;height: 100%;"></a>
+                              
+                                 <img src="img/KMAP6-LOGO-INFORAC-bianco_w58j.svg">
+                              
+			 </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="gn-menu-content-center">
+                <a href="http://localhost/" id="kmap-logo">
+                    <div class="logo-container">
+                        <img src="img/KMAP4-LOGO-2-white_w58j.svg">
+                        <span class="logo-text">UNEP-MAP Knowledge Management Platform</span>
+                    </div>
+                    <span class="sub-text">A unique hub to Mediterranean knowledge</span>
+                </a>
+                
+            </div>
+            <div class="gn-menu-content-right">
+                <ul class="gn-menu-list">
+                    <ul class="kmap-menu">
+                        <li class="kmap-menu-item">
+                            <a href="#">
+                                <div class="kmap-menu-icon">
+                                    <img src="img/maps_w58j.svg">
+                                </div>
+                                <div class="kmap-menu-label">
+                                    MAPS<br><span class="sub-text">DATA HUB</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="kmap-menu-item" style="--kmap-menu-icon-bg: #05d35d;">
+                            <a href="#">
+                                <div class="kmap-menu-icon">
+                                    <img src="img/library_w58j.svg">
+                                </div>
+                                <div class="kmap-menu-label">
+                                    Library<br><span class="sub-text">KNOWLEDGE HUB</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li class="kmap-menu-item" style="--kmap-menu-icon-bg: #0bbedb;">
+                            <a href="#">
+                                <div class="kmap-menu-icon">
+                                    <img src="img/network_w58j.svg">
+                                </div>
+                                <div class="kmap-menu-label">
+                                    Network<br><span class="sub-text">KNOWLEDGE EXCHANGE</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                        
+                    
+                </ul>
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+</header>
+
+<div class="gn-main-header-placeholder" style="height: 500px;"></div>
+
+
+<script>
+    (function () {
+        const mainHeader = document.querySelector('.gn-main-header');
+        const mainHeaderPlaceholder = document.querySelector('.gn-main-header-placeholder');
+        const topbar = document.querySelector('#gn-topbar');
+        function resize() {
+            if (mainHeaderPlaceholder && mainHeader) {
+                mainHeaderPlaceholder.style.height = mainHeader.clientHeight + 'px';
+            }
+            if (topbar && mainHeader) {
+                topbar.style.top = mainHeader.clientHeight + 'px';
+            }
+        }
+        window.addEventListener('resize', resize);
+        window.addEventListener('DOMContentLoaded', resize);
+        resize();
+    })();
+</script>
+
+                
+    
+                
+    <style>
+        .gn-content img{
+            width: 100%;
+        }
+        .gn-content .gn-wave-divider.light img{
+            filter: opacity(0.4);
+        }
+        .home-dataset-themes {
+            text-align: center;
+            padding: 16px 0;
+        }
+        .home-dataset-themes h1 {
+            font-weight: bold;
+            font-size: 1.5rem;
+            color: var(--gn-title-primary)
+        }
+        .home-dataset-themes ul {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0;
+            margin: 0;
+            justify-content: center;
+            list-style: none;
+            text-align: center;
+        }
+        .home-dataset-themes li {
+            width: 128px;
+            margin: 16px 8px;
+        }
+        .home-dataset-themes li img {
+            width: 85px;
+            height: auto;
+        }
+        #gn-home-featured-resources-grid, #gn-home-resources-grid, #ms-container {
+            display: none;
+        }
+        .gn-content .section-text {
+            text-align: justify;
+            padding: 10px 4px;
+            color: var(--gn-primary)
+        }
+        .gn-content .section-text h1 {
+            line-height: 2.4rem;
+			text-align: center;
+			font-size: 3rem;
+        }
+		.gn-content .section-text h2 {
+            line-height: 1.8rem;
+			text-align: center;
+			font-size: 1.4rem;
+        }
+        .gn-content .footer .logos {
+            display: flex;
+            padding: 0 50px;
+        }
+        .gn-content .footer {
+            padding: 20px;
+            text-align: justify;
+        }
+        .gn-content .footer .policy {
+            padding: 0;
+        }
+        @media (max-width: 1440px) { 
+            .gn-content .section-text {
+                padding: 40px;
+            }
+        }
+
+	.homepage-featured-items{
+		display: block;
+	}
+	.homepage-featured-items .gn-card-grid-container > h3{
+		display: none;
+	}
+	.homepage-featured-items .gn-card-grid-container > ul{
+		justify-content: center;
+	}
+	.gn-card-grid{
+		padding-top: 0 !important;
+		margin-top: -5px;
+	}
+    </style>
+    <div class="gn-container">
+        <div class="gn-content">
+            <div class="section-text">
+                <h1>KMaP platform is under maintenance at the moment.</h1>
+				<h2>In a few seconds you will be redirected to the 
+				<a href="https://www.info-rac.org/currently_offline/">INFO/RAC website</a>
+				</h2>
+            </div>
+            <div class="gn-wave-divider light"><img src="img/wave_w58j.svg"></div>
+
+          <div class="footer">
+                <div class="logos">
+                    <a href="https://www.unep.org/unepmap/" target="_blank" rel="noopener noreferrer"><img src="img/unep_w58j.png"></a>
+                    <a href="http://www.info-rac.org/" target="_blank" rel="noopener noreferrer"><img src="img/info-rac_w58j.png"></a>
+                    <a href="https://www.paprac.org/" target="_blank" rel="noopener noreferrer"><img src="img/paprac_w58j.png"></a>
+                    <a href="https://planbleu.org/" target="_blank" rel="noopener noreferrer"><img src="img/planbleu_w58j.png"></a>
+                    <a href="https://www.medwaves-centre.org/" target="_blank" rel="noopener noreferrer"><img src="img/medwaves-center_w58j.png"></a>
+                    <a href="https://www.rac-spa.org/" target="_blank" rel="noopener noreferrer"><img src="img/rac-spa_w58j.png"></a>
+                    <a href="https://www.rempec.org/en" target="_blank" rel="noopener noreferrer"><img src="img/rempec_w58j.png"></a>
+                    <a href="https://www.unep.org/unepmap/who-we-are/institutional-set/med-pol" target="_blank" rel="noopener noreferrer"><img src="img/medpol_w58j.png"></a>
+                </div>
+                <div class="sub-text">
+                    The platform has been developed within the INFO/RAC Program of Work 2022-2023 and the results you can appreciate on this site is the fruit of a cooperation work, led by INFO/RAC, of data review and harmonization among data providers and the RACs. Without this joint effort nothing of what you see could have been available. The platform in its stable version will also be connected to the World Environment Situation Room <a href="https://wesr.unep.org/" target="_blank" rel="noopener noreferrer">(https://wesr.unep.org/)</a> as our Regional Sea branch of the platform itself.
+                    <style>
+    .policy {
+        padding: 20px 0;
+        position: sticky;
+    }
+    .policy .plink {
+        text-align: center;
+    }
+</style>
+<div class="policy">
+    <div class="row">
+        <div class="col-xs-12 divider">
+            <hr>
+        </div>
+    </div>
+    <div class="plink">
+        <a href="https://wedocs.unep.org/bitstream/handle/20.500.11822/37132/21ig25_27_2510_eng.pdf" target="_blank" rel="noopener noreferrer">Data Policy</a> | <a href="http://www.info-rac.org/en/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+    </div>
+<footer class="gn-footer">
+    <ul>
+        <li>
+        </li>
+    </ul>
+</footer>
+                    <script type="text/javascript">
+                        // enable dropdown functionalities
+                        $('.dropdown-toggle').dropdown();
+                    </script>
+					<script type="text/javascript">
+					//redirect to infor rac
+					window.location.href(
+					</script>
+                
+            </div>
+    
+
+</body></html>
